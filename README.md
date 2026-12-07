@@ -1,6 +1,6 @@
 # EGEN Plugin Manager
 
-Service qui est l'autorité d'installation, d'activation et d'exploitation des plugins (par tenant) : API `plugin-manager/v1`, store PostgreSQL, sources et bundles OCI, vérification cosign et politiques OPA (ADR-16), adaptateurs d'exécution, stockage d'assets (`AssetStore`, ADR-18), autorisations OpenFGA, Registre du Core.
+Service qui est l'autorité d'installation, d'activation et d'exploitation des plugins (pour l'instance) : API `plugin-manager/v1`, store PostgreSQL, sources et bundles OCI, vérification cosign et politiques OPA (ADR-16), adaptateurs d'exécution, stockage d'assets (`AssetStore`, ADR-18), autorisations OpenFGA, Registre du Core.
 
 - **Langage** : Go ≥ 1.23 (ADR-15)
 - **Visibilité** : public
